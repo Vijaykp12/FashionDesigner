@@ -1,0 +1,59 @@
+# Project-wide ignores
+# See https://www.toptal.com/developers/gitignore/api/node,python
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.pyo
+*.pyd
+venv/
+.venv/
+env/
+ENV/
+
+# Backend virtualenv and environment files
+backend/venv/
+backend/.env
+backend/*.db
+backend/*.sqlite3
+backend/faiss_index/*.faiss
+
+# Node / Frontend
+node_modules/
+frontend/fashiondesign/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Next.js build output
+.next/
+frontend/fashiondesign/.next/
+out/
+
+# Local env files
+.env
+.env.*
+frontend/fashiondesign/.env.local
+
+# Logs
+logs/
+*.log
+
+# Docker
+docker-compose.override.yml
+
+# IDE/editor
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+.DS_Store
+
+# Misc
+dist/
+build/
+coverage/
+*.egg-info/
